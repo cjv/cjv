@@ -5,10 +5,10 @@
 ```javascript
 const developer = {
   name: "Courtney",
-  role: "Director of Engineering",
-  specialties: ["Technical Leadership", "System Design", "Test Automation"],
+  role: "Staff Technical Product Manager",
+  specialties: ["Technical Leadership", "System Design", "Integration Portals"],
   speaks: ["TypeScript", "React", "JavaScript", "Python"],
-  currentlyLearning: "AI coding tools for prototyping",
+  currentlyLearning: "ML Engineering",
   funFact: "Apps have a hard time with my name",
   passions: ["Quality-driven development", "Building reliable systems", "Mentoring engineers"],
   aiTools: ["Claude", "GitHub Copilot", "ChatGPT"],
